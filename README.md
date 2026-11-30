@@ -1,4 +1,4 @@
-# Fuel-Mate — Smart Ride Sharing & Fuel Cost Management
+ # Fuel-Mate — Smart Ride Sharing & Fuel Cost Management
 
 <p align="center">
   <strong>Share the Ride. Split the Fuel. Save More.</strong>
